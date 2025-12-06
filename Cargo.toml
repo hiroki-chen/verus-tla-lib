@@ -1,0 +1,13 @@
+[package]
+name = "tla"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+vstd = { git = "https://github.com/hiroki-chen/verus.git", default-features = false, branch = "verus-spec-const-fix" }
+verus_builtin = { git = "https://github.com/hiroki-chen/verus.git", branch = "verus-spec-const-fix" }
+verus_builtin_macros = { git = "https://github.com/hiroki-chen/verus.git", branch = "verus-spec-const-fix" }
+verus_state_machines_macros = { git = "https://github.com/hiroki-chen/verus.git", branch = "verus-spec-const-fix" }
+
+[package.metadata.verus]
+verify = true
